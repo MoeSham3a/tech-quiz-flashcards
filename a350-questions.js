@@ -990,6 +990,24 @@ const a350QuestionDatabase = {
       "correct_answer_indication": "Option C",
       "source_notes": "ACTUAL TEST QUESTION.",
       "citation": "Not provided in source"
+    },
+    {
+      "id": "OB_A350_036",
+      "section": "Open Book",
+      "manual": "Not provided in source",
+      "reference": "Not provided in source",
+      "topic": "BRAKES",
+      "question": "How does the BTV operate in contaminated mode?",
+      "options": [
+        "a. The behaviour is the same as BRK MED, except that the BTV contm disengages when the aircraft speed is below 10 kts.",
+        "b. BTV targets the first high speed exit.",
+        "c. BTV release the brakes near the selected exit",
+        "d. The deceleration profile is an initial linear increase in deceleration but ramps up to a target value"
+      ],
+      "correct_answer": 0,
+      "correct_answer_indication": "Option A",
+      "source_notes": "",
+      "citation": "Not provided in source"
     }
   ]
 };
