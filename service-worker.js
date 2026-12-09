@@ -1,9 +1,9 @@
 // ============================================================
 // Service Worker — Cache-First PWA Strategy
-// Version: v1.3.0
+// Version: v1.4.1
 // ============================================================
 
-const CACHE_VERSION = 'v1.3.0';
+const CACHE_VERSION = 'v1.4.1';
 const CACHE_NAME = `aviation-quiz-${CACHE_VERSION}`;
 
 // All app shell assets — these are pre-cached on install.
@@ -14,6 +14,11 @@ const ASSETS_TO_CACHE = [
     './style.css',
     './app.js',
     './questions.js',
+    './a350-quiz.html',
+    './a350-questions.js',
+    './a350-app.js',
+    './a350%20only%20logo.png',
+    './Airbus%20A380%20only%20Logo%20PNG%20SVG%20HD%20vectorseek.com.png',
     './a380-limits.html',
     './a380-limits-questions.js',
     './a380-limits-app.js',
