@@ -1008,6 +1008,59 @@ const a350QuestionDatabase = {
       "correct_answer_indication": "Option A",
       "source_notes": "",
       "citation": "Not provided in source"
+    },
+    {
+      "id": "CB_A350_022",
+      "section": "Closed Book",
+      "manual": "Not provided in source",
+      "reference": "FCOM-LIMITATIONS-AIRCRAFT GENERAL-SPEEDS-MAXIMUM SPEEDS WITH THE LANDING GEAR EXTENDED",
+      "topic": "LIMITATIONS",
+      "question": "What is VLE Speed?",
+      "options": [
+        "a. 250kts/M0.55.",
+        "b. 260kts/M0.6",
+        "c. 240kts/M0.5",
+        "d. 220kts/M0.45"
+      ],
+      "correct_answer": 0,
+      "correct_answer_indication": "Option A",
+      "source_notes": "",
+      "citation": "Not provided in source"
+    },
+    {
+      "id": "CB_A350_023",
+      "section": "Closed Book",
+      "manual": "Not provided in source",
+      "reference": "Not provided in source",
+      "topic": "Policy",
+      "question": "How do you manage communications during high workload?",
+      "options": [
+        "a. Briefings, use standard phraseology, and precise read back of clearances.",
+        "b. Speak faster to give yourself time",
+        "c. Use non standard abbreviations",
+        "d. Call someone for help"
+      ],
+      "correct_answer": 0,
+      "correct_answer_indication": "Option A",
+      "source_notes": "",
+      "citation": "Not provided in source"
+    },
+    {
+      "id": "OB_A350_037",
+      "section": "Open Book",
+      "manual": "Not provided in source",
+      "reference": "FCOM-SYSTEMS-22 AFS FLIGHT MANAGEMENT SYSTEM-ABNORMAL OPERATIONS-OVERVIEW-NORMAL OPERATION-MASTER AND SLAVE FMCS",
+      "topic": "Autoflight",
+      "question": "The selection of the master FMC is based on:",
+      "options": [
+        "a. Which AP is engaged",
+        "b. Position of the FMS selector",
+        "c. the movement of the sidestick during takeoff roll",
+        "d. Both A and B"
+      ],
+      "correct_answer": 3,
+      "correct_answer_indication": "Option D",
+      "source_notes": "",
+      "citation": "Not provided in source"
     }
-  ]
 };
